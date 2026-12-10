@@ -11,7 +11,7 @@ Termux အသုံးပြုသူများအတွက် ဖုန်း
 ## ထည့်သွင်းအသုံးပြုနည်း (Installation)
 
 ```bash
-git clone https://github.com့်Username/sysmon-tool.git
+git clone https://github.com/tar-coder/sysmon-tool.git
 cd sysmon-tool
 chmod +x sysmon.sh
 cp sysmon.sh \$PREFIX/bin/sysmon
